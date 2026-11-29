@@ -1,0 +1,265 @@
+{
+  "title": "Gestione manutenzione del verde pubblico",
+  "description": "Organizza le richieste di manutenzione per priorità e quartiere, dalla segnalazione alla chiusura dell’intervento.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste di manutenzione",
+      "description": "Segnalazioni ordinate per stato e priorità nei quartieri di Lumo.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        },
+        {
+          "label": "Interventi conclusi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice richiesta",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-021",
+          "Nubi",
+          "Potatura alberi",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "VG-022",
+          "Vela",
+          "Rimozione ramo caduto",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-023",
+          "Lumo",
+          "Taglio erba",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "VG-024",
+          "Nubi",
+          "Cura aiuole",
+          "Bassa",
+          "Conclusa"
+        ],
+        [
+          "VG-025",
+          "Vela",
+          "Controllo irrigazione",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "VG-026",
+          "Lumo",
+          "Potatura siepe",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "VG-027",
+          "Nubi",
+          "Ripristino panchina",
+          "Media",
+          "Conclusa"
+        ],
+        [
+          "VG-028",
+          "Vela",
+          "Raccolta ramaglie",
+          "Bassa",
+          "Da assegnare"
+        ]
+      ],
+      "form": [
+        "Codice richiesta",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-in-corso",
+      "title": "Interventi in corso",
+      "description": "Attività assegnate alle squadre di manutenzione dei quartieri.",
+      "metrics": [
+        {
+          "label": "Interventi attivi",
+          "value": "6"
+        },
+        {
+          "label": "Da avviare",
+          "value": "2"
+        },
+        {
+          "label": "In esecuzione",
+          "value": "3"
+        },
+        {
+          "label": "In verifica",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Quartiere",
+        "Attività",
+        "Squadra",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IN-041",
+          "Lumo",
+          "Potatura siepe",
+          "Squadra Brina",
+          "Da avviare"
+        ],
+        [
+          "IN-042",
+          "Nubi",
+          "Messa in sicurezza ramo",
+          "Squadra Vela",
+          "In esecuzione"
+        ],
+        [
+          "IN-043",
+          "Vela",
+          "Taglio erba",
+          "Squadra Lumo",
+          "In esecuzione"
+        ],
+        [
+          "IN-044",
+          "Lumo",
+          "Controllo irrigazione",
+          "Squadra Brina",
+          "In verifica"
+        ],
+        [
+          "IN-045",
+          "Nubi",
+          "Sistemazione aiuola",
+          "Squadra Vela",
+          "Da avviare"
+        ],
+        [
+          "IN-046",
+          "Vela",
+          "Raccolta ramaglie",
+          "Squadra Lumo",
+          "In esecuzione"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Quartiere",
+        "Attività",
+        "Squadra",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi",
+      "description": "Elenco delle aree comunali con attività ricorrenti e stato manutentivo.",
+      "metrics": [
+        {
+          "label": "Aree monitorate",
+          "value": "6"
+        },
+        {
+          "label": "Interventi programmati",
+          "value": "3"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "1"
+        },
+        {
+          "label": "Verifiche recenti",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Categoria",
+        "Attività ricorrente",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "Giardino delle Vele",
+          "Vela",
+          "Giardino",
+          "Taglio erba",
+          "Media"
+        ],
+        [
+          "Parco dei Nubi",
+          "Nubi",
+          "Parco",
+          "Controllo alberature",
+          "Alta"
+        ],
+        [
+          "Prato Lumo",
+          "Lumo",
+          "Prato",
+          "Raccolta foglie",
+          "Bassa"
+        ],
+        [
+          "Aiuola delle Brume",
+          "Nubi",
+          "Aiuola",
+          "Cura stagionale",
+          "Media"
+        ],
+        [
+          "Boschetto Vela",
+          "Vela",
+          "Boschetto",
+          "Controllo sentieri",
+          "Bassa"
+        ],
+        [
+          "Giardino di Smeria",
+          "Lumo",
+          "Giardino",
+          "Verifica irrigazione",
+          "Media"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Categoria",
+        "Attività ricorrente",
+        "Priorità"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
